@@ -1,0 +1,20 @@
+{
+  "name": "django_reverse_admin",
+  "package": "django_reverse_admin",
+  "version": "1.0.0",
+  "title": "مكتبة django_reverse_admin — مكتبة django_reverse_admin للغة APL للغة APL",
+  "description": "مكتبة django_reverse_admin للغة APL. كلمات عربية للغة APL تلف حزمة django_reverse_admin.",
+  "entry": "django_reverse_admin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django_reverse_admin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_reverse_admin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_reverse_admin"
+}
