@@ -3,7 +3,7 @@
  "package": "django_reverse_admin",
  "version": "1.0.0",
  "title": "مكتبة django_reverse_admin للغة APL",
- "description": "مكتبة django_reverse_admin للغة APL. كلمات عربية للغة APL تلف حزمة django_reverse_admin.",
+ "description": "إدارة النماذج المرتبطة في لوحة Django بأسماء عربية: شاشات الإضافة والتعديل.",
  "entry": "django_reverse_admin_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
